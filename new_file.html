@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="weather">Select the weather type today: </label>
+    <!-- use label tag instead of p or div tag cus <label> tells browser, search engines and other devs that this text defines a form control -->
+
+    <!-- making a selector and adding choices. select opening tag shld hv id. option tags shld hv value -->
+    <select id="weather"> 
+        <option value="">--Make a choice--</option>
+        <option value="sunny">Sunny</option>
+        <option value="rainy">Rainy</option>
+        <option value="snowing">Snowing</option>
+        <option value="overcast">Overcast</option>
+    </select>
+
+    <!-- making an extra container for temperature input on sunny day. for nested if else practice -->
+    <div id="extra" style="display: none;"> <!-- add the style because without it, the container will appear when no weather has been selected -->
+        <label for="userInput">Please provide temperature: </label>
+        <input type="number" id="userInput">
+    </div>
+
+    <p></p> <!-- will need this later to insert some text -->
+
+    <script src="new_file.js"></script>
+</body>
+</html>
